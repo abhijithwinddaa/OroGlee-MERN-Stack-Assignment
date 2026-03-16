@@ -244,22 +244,26 @@ Status update payload:
 ### Recommended Free Setup (Netlify + Render)
 
 1. Deploy backend on Render:
-  - Root directory: `server`
-  - Build command: `npm install`
-  - Start command: `npm start`
-  - After deployment, verify `https://<render-app>/api/health`
+
+- Root directory: `server`
+- Build command: `npm install`
+- Start command: `npm start`
+- After deployment, verify `https://<render-app>/api/health`
+
 2. Deploy frontend on Netlify:
-  - Base directory: `client`
-  - Build command: `npm run build`
-  - Publish directory: `client/dist`
-  - Environment variable: `VITE_API_URL=https://<render-app>/api`
+
+- Base directory: `client`
+- Build command: `npm run build`
+- Publish directory: `dist` (Netlify may display the resolved path as `client/dist` when the base directory is `client`)
+- Environment variable: `VITE_API_URL=https://<render-app>/api`
+
 3. Redeploy frontend after setting `VITE_API_URL` and verify booking + admin flow end-to-end.
 
 ## Submission Links
 
-- GitHub Repository: `<add-your-github-repo-link>`
-- Frontend Live URL: `<add-your-netlify-url>`
-- Backend Live URL: `<add-your-render-url>`
+- GitHub Repository: `https://github.com/abhijithwinddaa/OroGlee-MERN-Stack-Assignment`
+- Frontend Live URL: `https://oroglee-mern-stack-assignment.netlify.app/`
+- Backend Live URL: `https://oroglee-mern-stack-assignment.onrender.com`
 - Screen Recording (optional): `<add-recording-link>`
 
 ## Submission Checklist
