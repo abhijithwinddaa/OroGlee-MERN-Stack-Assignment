@@ -1,0 +1,26 @@
+{
+  "name": "oroglee-mern-stack-assignment",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack dentist appointment booking platform for the OroGlee assignment.",
+  "scripts": {
+    "bootstrap": "npm install --prefix client && npm install --prefix server",
+    "dev": "concurrently \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "dev:client": "npm --prefix client run dev",
+    "dev:server": "npm --prefix server run dev",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server run start"
+  },
+  "keywords": [
+    "react",
+    "express",
+    "sqlite",
+    "tailwindcss",
+    "assignment"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
